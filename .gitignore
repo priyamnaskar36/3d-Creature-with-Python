@@ -1,0 +1,19 @@
+# Local environments and caches
+eye/
+__pycache__/
+*.py[cod]
+_cupy_test_cache/
+.pytest_cache/
+
+# Generated media and previews
+*.mp4
+*.tmp.mp4
+preview_*.png
+*_frame.png
+living_ascii_*.png
+debug_masks.png
+
+# Downloaded/runtime assets
+I-love-you-globe/fonts/
+I-love-you-globe/data/
+*.eyes.json

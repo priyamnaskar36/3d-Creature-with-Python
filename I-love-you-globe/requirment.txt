@@ -1,0 +1,11 @@
+numpy>=1.21
+pillow>=10.1
+shapely>=2.0
+
+# Optional: bundled ffmpeg, used only if ffmpeg is not on your PATH
+# imageio-ffmpeg>=0.4.9
+
+# Optional NVIDIA CUDA math acceleration (requires an NVIDIA driver/CUDA 12.x):
+# cupy-cuda12x>=14.0
+# nvidia-cuda-nvrtc-cu12>=12.9
+# nvidia-cuda-runtime-cu12>=12.9

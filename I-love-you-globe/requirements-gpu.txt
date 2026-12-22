@@ -1,0 +1,5 @@
+-r requirment.txt
+cupy-cuda12x>=14.0
+nvidia-cuda-nvrtc-cu12>=12.9
+nvidia-cuda-runtime-cu12>=12.9
+imageio-ffmpeg>=0.4.9
